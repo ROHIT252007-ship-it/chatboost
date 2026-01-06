@@ -1,0 +1,19 @@
+import React from 'react';
+import Svg, { Path } from 'react-native-svg';
+
+const BackIcon = ({ size = 50, color = '#5170FF' }) => {
+  return (
+    <Svg
+      width={size}
+      height={size}
+      viewBox="0 0 32 32"
+    >
+      <Path
+        d="M22,15H12.41l2.3-2.29a1,1,0,0,0-1.42-1.42l-4,4a1,1,0,0,0-.21.33,1,1,0,0,0,0,.76,1,1,0,0,0,.21.33l4,4a1,1,0,0,0,1.42,0,1,1,0,0,0,0-1.42L12.41,17H22a1,1,0,0,0,0-2Z"
+        fill={color}
+      />
+    </Svg>
+  );
+};
+
+export default BackIcon;
